@@ -76,6 +76,16 @@ Versatile Full-Stack Software Engineer with proven experience designing, buildin
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fajarbaharis&layout=compact&theme=tokyonight&hide_border=true&title_color=7aa2f7&text_color=a9b1d6" alt="Top Languages" height="165" />
 </div>
 
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./dist/github-snake.svg" />
+    <img alt="GitHub Contribution Random Snake" src="./dist/github-snake.svg" />
+  </picture>
+</div>
+
 ---
 
 ### Contact & Collaboration
